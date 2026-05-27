@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <h1>Simple Calculator</h1>
+
+    <div class="row">
+      <label>Number 1
+        <input type="number" id="num1" step="any" placeholder="Enter first number">
+      </label>
+    </div>
+
+    <div class="row">
+      <label>Number 2
+        <input type="number" id="num2" step="any" placeholder="Enter second number">
+      </label>
+    </div>
+
+    <div class="row">
+      <label>Operation
+        <select id="operation">
+          <option value="add">Addition (+)</option>
+          <option value="subtract">Subtraction (−)</option>
+          <option value="multiply">Multiplication (×)</option>
+          <option value="divide">Division (÷)</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="buttons">
+      <button id="calculate">Calculate</button>
+      <button id="clear">Clear</button>
+    </div>
+
+    <div id="result" class="result">Result: —</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
